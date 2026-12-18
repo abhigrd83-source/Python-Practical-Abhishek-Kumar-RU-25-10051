@@ -23,4 +23,3 @@ Python 3 is required. For Unit 5, install:
 
 For Q2.1, keep `billing_utils.py` in the same folder as `2.1_retail_billing.py`.
 
-Run each Python file from its unit folder. Programs that create output files save them in the current working folder.
