@@ -1,0 +1,16 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+1,2026-12-01,North,Food,A,2.0,100.0,200.0
+2,2026-12-01,South,Tech,B,1.0,500.0,500.0
+3,2026-12-01,North,Food,C,2.0,150.0,300.0
+4,2026-12-01,West,Clothing,D,4.0,200.0,800.0
+5,2026-12-01,North,Tech,E,3.0,175.0,525.0
+6,2026-12-01,South,Food,F,2.0,120.0,240.0
+7,2026-12-01,East,Clothing,G,5.0,80.0,400.0
+8,2026-12-01,West,Tech,H,1.0,700.0,700.0
+9,2026-12-01,North,Food,I,3.0,90.0,270.0
+10,2026-12-01,South,Clothing,J,2.0,250.0,500.0
+11,2026-12-01,East,Tech,K,2.0,400.0,800.0
+12,2026-12-01,West,Food,L,4.0,130.0,520.0
+13,2026-12-01,North,Clothing,M,1.0,220.0,220.0
+14,2026-12-01,South,Tech,N,2.0,600.0,1200.0
+15,2026-12-01,East,Food,O,3.0,110.0,330.0
